@@ -1,7 +1,7 @@
 This page has intentionally been left blank until further notice. Work in progress..
-# Introduction to Origo and this Wiki
 
 # Framework outline
+Nice graphics goes here
 
 #What do you need to get Origo up and Running?
 
