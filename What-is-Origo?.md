@@ -2,4 +2,4 @@ This page has intentionally been left blank until further notice. Work in progre
 
 
 
-Nästa avsnitt: [Framework Outline](https://github.com/origo-map/origo/wiki/-Framework-outline)
+Next section: [Framework Outline](https://github.com/origo-map/origo/wiki/-Framework-outline)
