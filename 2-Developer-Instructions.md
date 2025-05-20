@@ -1,3 +1,15 @@
+# Issues
+
+Always start by adding an issue before putting a lot of effort into making a pull request. The core developer team will consider if and how the fix or functionality should be implemented in the repository. Sometimes, the functionality may be outside of what the community in general expects of the application. Sometimes, the functionality should be developed as a plugin, in its own repository.
+
+Use the provided issue template and make an effort to provide a clear and detailed description. Providing screenshots, animations and other supporting materials can do wonders to convey a complex concept.
+
+# Pull requests
+
+Follow the instructions provided here: [DEVELOPING](https://github.com/origo-map/origo/blob/master/DEVELOPING.md)
+
+All new features or changes to existing functionality should be clearly documented in the [origo-documentation](https://github.com/origo-map/origo-documentation) repository. It is the PR author's responsibility to also publish a PR updating the relevant sections of the documentation.
+
 # Tags
 
 When managing incoming issues and pull requests, the core developer team uses some of the available tags to keep track of to-dos and how to treat suggestions.
