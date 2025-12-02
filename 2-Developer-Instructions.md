@@ -42,3 +42,5 @@ The developer team considers it within the scope of their responsibility to revi
   * _Core developers assign themselves to issues if/when they plan to start working on a PR._
 * Pull Requests
   * _Core developers assign themselves to PRs to indicate that they plan to test/review the PR._
+
+# Release Instructions
